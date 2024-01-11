@@ -6,6 +6,7 @@
 
 # IMPORT MODULE
 
+import utils.session
 import json
 import requests
 import time
